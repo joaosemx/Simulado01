@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.celular {
+    display: block;
+}
+
+.manutencao {
+    display: none;
+}
+
+nav {
+    background-color: rgb(255, 81, 0);
+    display: flex;
+    justify-content: flex-end;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+}
+
+.nav-list a {
+    color: white;
+    text-decoration: none;;
+}
+
+.nav-list a:hover {
+    color:rgb(255, 81, 0);
+    background-color: white;
+    padding: 10px 4px;
+    
+}
+
+.box {
+    background-color:rgb(21, 21, 105);
+    width: 100%;
+    height: 500px;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+}
+
+.center-card {
+    margin-top: 20px;
+    background-color: #fff;
+    height: 450px;
+    color:rgb(255, 81, 0); 
+    font-weight: bold;  
+    border-radius: 25px;
+    border: 5px solid rgb(255, 81, 0);
+    padding: 20px;
+    width: 1200px;
+}
+
+.card-title {
+    color: black;
+    display: flex;
+    justify-content: center;
+}
+
+.card-text {
+    display: flex;
+    justify-content: center;
+}
+
+.main-box {
+    bacground-color: #fff;
+    width: 100%;
+}
+
+.telefone-card {
+    justify-content: center;
+    align-items: center;
+}
+
+.telefone {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    width: 1200px;
+}
+
+.telefone-title {
+    justify-content: center;
+    font-weight: bold;
+    text-align: center;
+}
+
+.telefone-summary {
+    color: rgb(255, 81, 0);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.telefone-img {
+    width: 200px;
+    justify-content: center;
+    align-items: center;
+}
+
+.telefone-card img {
+    width: 150px;
+    height: 280px;
+    object-fit: cover;
+}
+
+.telefone-card {
+    text-align: center;
+}
+
+
+.text-area {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: left; 
+}
+
+.text-area h2 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.text-area p {
+    margin-bottom: 20px;
+    line-height: 1.6; 
+}
+
+footer {
+    background-color: rgb(184, 88, 43);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+@media (max-width: 768px) {
+
+    nav {
+        justify-content: center;
+    }
+
+    .celular {
+        display: none;
+    }
+
+    .manutencao {
+        display: block;
+        width: 70%;
+        margin-right: 40px;
+    }
+
+    .telefone {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .telefone-card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .center-card {
+        width: 335px;
+        height: 420px;
+    }
+}
